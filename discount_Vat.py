@@ -10,6 +10,6 @@ totPrice = discPrice + vat
 st.header(f"• ส่วนลด: {disc:.2f} บาท")
 st.header(f"• ราคาหลังลด: {discPrice:.2f} บาท")
 st.header(f"• ภาษีมูลค่าเพิ่ม (VAT 7%): **{vat:.2f}** บาท")
-st.header(f"• ราคาสุทธิ: {net_price:.2f} บาท")
+st.header(f"• ราคาสุทธิ: {totPrice:.2f} บาท")
 st.divider()
 st.write("นายพงศ์เพียร ห่างสูงเนิน เลขที่ 22  ม.4/5")
