@@ -199,3 +199,13 @@ if "start" in st.session_state and not st.session_state.get("is_ended", False):
     if st.button("📥 ส่งคำตอบ"):
         st.session_state.is_ended = True
         st.rerun()
+
+    time.sleep(1)
+    st.rerun()
+
+if st.session_state.get("is_ended", False):
+    show_result_dialog(ans1, ans2)
+
+st.divider()
+st.write("นายพงศ์เพียร ห่างสูงเนิน เลขที่ 22 ม.4/5")
+
