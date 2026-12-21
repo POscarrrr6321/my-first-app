@@ -1,7 +1,7 @@
 import time
 import streamlit as st
 
-st.title("เกมเติมคำภาษาอังกฤษกู้ระเบิด")
+st.title("เกมเติมคำภาษาอังกฤษกู้ระเบิด(ตัวหน้าพิมพ์ใหญ่)")
 
 if "ans1_val" not in st.session_state:
     st.session_state.ans1_val = ""
@@ -55,61 +55,61 @@ def show_result_dialog(ans1, ans2, ans3, ans4, ans5):
     u_ans4 = ans9.strip().lower()
     u_ans5 = ans10.strip().lower()
 
-    if u_ans1 == "apple", "Apple":
+    if u_ans1 == "Apple":
         st.success("✅ ข้อ 1: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 1: ยังไม่ถูกต้อง (คุณตอบ '{u_ans1}')")
 
-    if u_ans2 == "fish", "Fish":
+    if u_ans2 == "Fish":
         st.success("✅ ข้อ 2: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 2: ยังไม่ถูกต้อง (คุณตอบ '{u_ans2}')")
 
-    if u_ans3 == "coconut", "Coconut":
+    if u_ans3 == "Coconut":
         st.success("✅ ข้อ 3: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 3: ยังไม่ถูกต้อง (คุณตอบ '{u_ans3}')")
 
-    if u_ans4 == "pencil", "Pencil":
+    if u_ans4 == "Pencil":
         st.success("✅ ข้อ 4: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 4: ยังไม่ถูกต้อง (คุณตอบ '{u_ans4}')")
 
-    if u_ans5 == "ruler", "Ruler":
+    if u_ans5 == "Ruler":
         st.success("✅ ข้อ 5: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 5: ยังไม่ถูกต้อง (คุณตอบ '{u_ans5}')")
 
-    if u_ans6 == "banana", "Banana":
+    if u_ans6 == "Banana":
         st.success("✅ ข้อ 6: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 6: ยังไม่ถูกต้อง (คุณตอบ '{u_ans6}')")
 
-    if u_ans7 == "backpack", "Backpack":
+    if u_ans7 == "Backpack":
         st.success("✅ ข้อ 7: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 7: ยังไม่ถูกต้อง (คุณตอบ '{u_ans7}')")
 
-    if u_ans8 == "mango", "Mango":
+    if u_ans8 == "Mango":
         st.success("✅ ข้อ 8: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 8: ยังไม่ถูกต้อง (คุณตอบ '{u_ans8}')")
 
-    if u_ans9 == "bulb", "Bulb":
+    if u_ans9 == "Bulb":
         st.success("✅ ข้อ 9: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 9: ยังไม่ถูกต้อง (คุณตอบ '{u_ans9}')")
 
-    if u_ans10 == "glasses", "Glasses":
+    if u_ans10 == "Glasses":
         st.success("✅ ข้อ 10: ถูกต้อง")
         score += 1
     else:
