@@ -40,7 +40,7 @@ def reset_game():
 
 
 @st.dialog("📊 สรุปผลการเล่นเกม")
-def show_result_dialog(ans1, ans2, ans3, ans4, ans5):
+def show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans10):
     st.balloons()
     score = 0
 
@@ -49,11 +49,11 @@ def show_result_dialog(ans1, ans2, ans3, ans4, ans5):
     u_ans3 = ans3.strip().lower()
     u_ans4 = ans4.strip().lower()
     u_ans5 = ans5.strip().lower()
-    u_ans1 = ans6.strip().lower()
-    u_ans2 = ans7.strip().lower()
-    u_ans3 = ans8.strip().lower()
-    u_ans4 = ans9.strip().lower()
-    u_ans5 = ans10.strip().lower()
+    u_ans6 = ans6.strip().lower()
+    u_ans7 = ans7.strip().lower()
+    u_ans8 = ans8.strip().lower()
+    u_ans9 = ans9.strip().lower()
+    u_ans10 = ans10.strip().lower()
 
     if u_ans1 == "Apple":
         st.success("✅ ข้อ 1: ถูกต้อง")
@@ -204,7 +204,7 @@ if "start" in st.session_state and not st.session_state.get("is_ended", False):
     st.rerun()
 
 if st.session_state.get("is_ended", False):
-    show_result_dialog(ans1, ans2)
+    show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans10)
 
 st.divider()
 st.write("นายพงศ์เพียร ห่างสูงเนิน เลขที่ 22 ม.4/5")
