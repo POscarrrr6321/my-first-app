@@ -1,7 +1,7 @@
 import time
 import streamlit as st
 
-st.title("เกมเติมคำภาษาอังกฤษกู้ระเบิด(ตัวหน้าพิมพ์ใหญ่)")
+st.title("เกมเติมคำภาษาอังกฤษกู้ระเบิด(ตัวหน้าพิมพ์เล็ก)")
 
 if "ans1_val" not in st.session_state:
     st.session_state.ans1_val = ""
@@ -127,7 +127,7 @@ def show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans
 st.button("🎮 เริ่มเล่นเกม", on_click=reset_game)
 
 if "start" in st.session_state and not st.session_state.get("is_ended", False):
-    time_left = int(35 - (time.time() - st.session_state.start))
+    time_left = int(50 - (time.time() - st.session_state.start))
 
     if time_left > 0:
         st.error(f"⏳ เหลือเวลา: {time_left} วินาที")
